@@ -3,7 +3,7 @@
 
 You are a junior analyst at a fictional Canadian lender. The collections manager can review one borrower segment next week. Which segment should go first? Check whether delinquency worsened in Q4 and explain whether prioritizing the largest overdue balance would lead to the same decision as prioritizing the highest delinquency rate.
 
-## Get started • 30 minutes
+## Get started
 
 Extract the ZIP and open a terminal inside credit-risk. Use Python 3.12 and Java 17. On Windows PowerShell activate with `.venv\\Scripts\\Activate.ps1`.
 
@@ -20,7 +20,7 @@ git switch -c analysis/credit-review
 
 The CSVs are included but ignored by Git. After a fresh clone run `python src/generate.py` before testing. Seed 41 recreates the inputs. Keep the generator unchanged. Work from the project root and commit each completed stage.
 
-## Understand the data • 60 minutes
+## Understand the data
 
 | CSV | One row | Checks |
 |---|---|---|
@@ -38,7 +38,7 @@ At each month-end include only instalments due by then. Subtract a receipt only 
 
 **Example** • A CAD 500 instalment due September 15 receives CAD 200 on October 5. At September 30 the balance is CAD 500 and DPD is 15. At October 31 the balance is CAD 300 and DPD is 46, assuming all other instalments are current. A full October 5 payment would instead leave zero DPD at October 31.
 
-## Answer the manager’s questions • 2½–3 hours
+## Answer the manager’s questions
 
 Complete the numbered SQL files and run `python src/analyze.py`. End each file with a result query. Use views for intermediate results. Show counts beside rates.
 
@@ -65,7 +65,7 @@ Complete the numbered SQL files and run `python src/analyze.py`. End each file w
 14. Can original principal and arrears alone establish expected credit loss? Explain what is missing.
 15. What additional evidence would you request before changing lending policy?
 
-## Verify and present • 2–2½ hours
+## Verify and present
 
 - Complete and run `python src/check_spark.py`. Recompute Q5 independently in PySpark. Compare both counts with DuckDB and investigate differences.
 - Launch `jupyter lab`. Use review.ipynb for a monthly trend chart and a comparison of score-band rates and overdue dollars. Label units and explain each chart in one sentence.
