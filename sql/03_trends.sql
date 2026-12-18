@@ -1,0 +1,1 @@
+-- Q9–12. Build historical snapshots using only payments received by each cutoff.

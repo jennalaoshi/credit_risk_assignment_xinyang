@@ -1,0 +1,1 @@
+-- Q5–8. Create a reusable loan snapshot view.
