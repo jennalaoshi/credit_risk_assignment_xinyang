@@ -1,5 +1,4 @@
 # Credit risk and loan portfolio analysis
-**ShoulderU • Independent project • 6–8 hours • 31 December 2026**
 
 You are a junior analyst at a fictional Canadian lender. The collections manager can review one borrower segment next week. Which segment should go first? Check whether delinquency worsened in Q4 and explain whether prioritizing the largest overdue balance would lead to the same decision as prioritizing the highest delinquency rate.
 
